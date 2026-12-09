@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "preserve-while-learning"
+version = "0.2.0"
+description = "Partially supervised detection and segmentation with degradation-aware switching and SAMEnhancer"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch>=2.0,<2.6",
+    "torchvision>=0.15,<0.21",
+    "numpy>=1.23,<2",
+    "opencv-python>=4.7,<4.12",
+]
+
+[project.optional-dependencies]
+sam = ["mobile-sam @ git+https://github.com/ChaoningZhang/MobileSAM.git", "timm>=0.9,<1"]
+
+[project.scripts]
+pwl-pretrain = "pwl.pretrain:main"
+pwl-train = "pwl.train:main"
+pwl-evaluate = "pwl.evaluate:main"
+
+[tool.setuptools.packages.find]
+include = ["pwl*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["pwl"]
+known-third-party = ["cv2", "numpy", "torch"]
