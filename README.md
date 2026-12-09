@@ -145,12 +145,7 @@ The equivalent module commands are `python -m pwl.pretrain`,
 
 ## Results
 
-All numbers are from the paper. Detection is reported as mAP50 and drivable-area
-segmentation as mIoU, both in percent. "Alternating" denotes ordinary
-alternating training, which optimizes only the annotated task of the current
-dataset. All experiments ran in PyTorch on one NVIDIA RTX 4090 with an initial
-learning rate of 1e-4; the validation data used for switching are split from
-the training set and do not overlap with the evaluation set.
+Detection is reported as mAP50 and drivable-area segmentation as mIoU, both in percent. "Alternating" denotes ordinaryalternating training, which optimizes only the annotated task of the current dataset. All experiments ran in PyTorch on one NVIDIA RTX 4090; the validation data used for switching are split from the training set and do not overlap with the evaluation set.
 
 Datasets:
 
