@@ -230,7 +230,7 @@ degradation-aware switching; CU: historical-best checkpoint updates.
 | Variant | CS | DAS | CU | mAP50 | mIoU |
 | --- | :-: | :-: | :-: | --- | --- |
 | Alternating | | | | 29.7 | 91.3 |
-| + CS | ✓ | | | – | – |
+| + CS | ✓ | | | 31.2 | 91.6 |
 | + DAS | | ✓ | | 30.8 | 91.3 |
 | + CS + CU | ✓ | | ✓ | 32.0 | 93.0 |
 | + CS + DAS | ✓ | ✓ | | 31.2 | 92.1 |
